@@ -23,7 +23,7 @@ We can now add a new script. Just write it in your favourite editor and save it 
 
  git status
 
-all changes, which have been made after the last commit are shown. We now see our script under untracked files. So let's add the new script to the repo:
+All changes, which have been made after the last commit are shown. We now see our script under untracked files. So let's add the new script to the repo:
 
  git add MYSCRIPT
 
@@ -36,7 +36,7 @@ This will open editor where you have to type your commit message, which can be m
  MYSCRIPT added
  See http://pymolwiki.org/index.php/MYSCRIPT for details of usage
 
-All subversion user now have to keep attention, git not commits into the remote repo, but into a local on. Our commit is still onto our box. Sending it to the remote repo in our case onto the Github is done via the push command
+All subversion user now have to keep attention, git not commits into the remote repo, but into a local one. Our commit is still onto our box. Sending it to the remote repo in our case onto the Github is done via the push command
 
  git push
 
