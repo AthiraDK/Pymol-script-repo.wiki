@@ -13,7 +13,7 @@ First of all we have to setup some basic things. therefor we open a shell and ty
  git config –global color.branch auto
  git config –global color.status auto
 
-Then you need an account at "github.com":github.com. During registration you will be asked to deposit your public ssh key (be sure that is really your public one). With this you gain access to every public repo on GitHub.
+Then you need an account at "github.com":github.com. During registration you will be asked to deposit your public ssh key (be sure that it is really your public one). With this you gain access to every public repo on GitHub.
 
 Once you have an account you can checkout the repo via 
 
