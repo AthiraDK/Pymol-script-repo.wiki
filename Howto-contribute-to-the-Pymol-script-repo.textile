@@ -53,7 +53,7 @@ Now we like to update our script, so open it again in the editor of your choice 
 
  git status
 
-We now see the script at "Changed but not updated". Lets see whats the diferents to what was there before
+We now see the script at "Changed but not updated". Lets see what are the differences to what was there before
 
  git diff MYSCRIPT
 
